@@ -1,0 +1,16 @@
+*.pyc
+*.out
+.env
+*.log
+datasets/*
+paper_output*
+*.zip
+.venv/
+__pycache__/
+/branch_level_mae_increments.png
+/modality_shuffling_negative_control.png
+/sensitivity_branch_consistency_weights.pdf
+/tacl_net_ablation_mae_degradation.png
+/training_dynamics.png
+/training_dynamics_caption.html
+/training_dynamics_mosi.png
